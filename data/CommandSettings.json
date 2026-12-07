@@ -1,6 +1,6 @@
 {
   "givecoins": {
-    "Enabled": true,
+    "Enabled": false,
     "CooldownSeconds": 5,
     "Cost": 0,
     "SupportsCost": false,
@@ -19,7 +19,7 @@
     "CustomData": ""
   },
   "givekarma": {
-    "Enabled": true,
+    "Enabled": false,
     "CooldownSeconds": 5,
     "Cost": 0,
     "SupportsCost": false,
@@ -367,7 +367,7 @@
     "SupportsCost": false,
     "PermissionLevel": "everyone",
     "RequiresConfirmation": false,
-    "CommandAlias": "гроші",
+    "CommandAlias": "баланс",
     "useCommandCooldown": true,
     "MaxUsesPerCooldownPeriod": 0,
     "Label": "check balance",
@@ -434,7 +434,7 @@
     "DefaultLootBoxSize": 1,
     "MinLootBoxSize": 1,
     "MaxLootBoxSize": 10,
-    "CustomData": "{\"showDebugInfo\":\"false\"}"
+    "CustomData": "{\"showDebugInfo\":\"False\"}"
   },
   "giftcoins": {
     "Enabled": true,
@@ -457,14 +457,14 @@
   },
   "buy": {
     "Enabled": true,
-    "CooldownSeconds": 1,
+    "CooldownSeconds": 5,
     "Cost": 0,
     "SupportsCost": false,
     "PermissionLevel": "everyone",
     "RequiresConfirmation": false,
     "CommandAlias": "купити",
     "useCommandCooldown": true,
-    "MaxUsesPerCooldownPeriod": 0,
+    "MaxUsesPerCooldownPeriod": 1,
     "Label": "buy",
     "CommandDescription": "Purchase items or pawns from the store",
     "AllowedRaidTypes": [],
@@ -595,7 +595,7 @@
     "SupportsCost": false,
     "PermissionLevel": "everyone",
     "RequiresConfirmation": false,
-    "CommandAlias": "",
+    "CommandAlias": "Подія",
     "useCommandCooldown": false,
     "MaxUsesPerCooldownPeriod": 0,
     "Label": "Event Command",
