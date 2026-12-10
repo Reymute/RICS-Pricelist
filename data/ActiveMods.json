@@ -1,6 +1,6 @@
 {
-  "exportedAt": "2026-12-07T19:19:57.8219128Z",
-  "totalActiveMods": 21,
+  "exportedAt": "2026-12-10T14:41:17.6232959Z",
+  "totalActiveMods": 24,
   "mods": [
     {
       "author": "Captolamia",
@@ -75,9 +75,21 @@
       "version": null
     },
     {
+      "author": "Jaxe",
+      "name": "Interaction Bubbles",
+      "steamId": "1516158345",
+      "version": null
+    },
+    {
       "author": "Ludeon Studios",
       "name": "Odyssey",
       "steamId": null,
+      "version": null
+    },
+    {
+      "author": "Peppsen",
+      "name": "P-Music",
+      "steamId": "725130005",
       "version": null
     },
     {
@@ -115,6 +127,12 @@
       "name": "Tainted Renaming",
       "steamId": "2021251001",
       "version": null
+    },
+    {
+      "author": "NachoToast",
+      "name": "Trading Spot Rewritten",
+      "steamId": "3780903689",
+      "version": "1.2"
     },
     {
       "author": "Oskar Potocki,  XeoNovaDan,  Orion,  Kikohi,  Taranchuk,  Sarg Bjornson,  Erdelf",

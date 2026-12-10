@@ -4600,7 +4600,7 @@
       "IsEquippable": false,
       "IsWearable": false,
       "Mod": "Core",
-      "BasePrice": 4500,
+      "BasePrice": 4000,
       "Category": "Архотехнології",
       "Enabled": true,
       "modactive": true
@@ -4615,7 +4615,7 @@
       "IsEquippable": false,
       "IsWearable": false,
       "Mod": "Core",
-      "BasePrice": 5000,
+      "BasePrice": 4000,
       "Category": "Архотехнології",
       "Enabled": true,
       "modactive": true
@@ -4630,7 +4630,7 @@
       "IsEquippable": false,
       "IsWearable": false,
       "Mod": "Core",
-      "BasePrice": 5000,
+      "BasePrice": 4000,
       "Category": "Архотехнології",
       "Enabled": true,
       "modactive": true

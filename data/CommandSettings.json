@@ -967,7 +967,7 @@
     "DefaultLootBoxSize": 1,
     "MinLootBoxSize": 1,
     "MaxLootBoxSize": 10,
-    "CustomData": "{\"enableSelfRevive\":\"true\",\"enableTargetRevive\":\"true\",\"enableAllRevive\":\"False\",\"reviveCostMultiplier\":\"2\"}"
+    "CustomData": "{\"enableSelfRevive\":\"true\",\"enableTargetRevive\":\"true\",\"enableAllRevive\":\"False\",\"reviveCostMultiplier\":\"0.5\"}"
   },
   "healpawn": {
     "Enabled": true,
