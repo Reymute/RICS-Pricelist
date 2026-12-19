@@ -2,14 +2,14 @@
   "Clear": {
     "DefName": "Clear",
     "Label": "ясно",
-    "Description": "Ясний день. Ніяких штрафів чи модифікацій.",
+    "Description": "Ясний день. Жодних штрафів чи модифікаторів.",
     "BaseCost": 300,
     "KarmaType": "Good",
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "Fog": {
     "DefName": "Fog",
@@ -21,43 +21,43 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "Rain": {
     "DefName": "Rain",
     "Label": "дощ",
-    "Description": "Дощ зменшує точність далекобійної зброї, гасить вогонь, і сповільнює людей.",
+    "Description": "Дощ знижує точність далекобійної зброї, гасить вогонь і сповільнює людей.",
     "BaseCost": 400,
     "KarmaType": "Neutral",
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "DryThunderstorm": {
     "DefName": "DryThunderstorm",
-    "Label": "гроза з дощем",
-    "Description": "Сухі грози небезпечні, тому що блискавка може почати пожежу, і немає дощу щоб її загасити.",
+    "Label": "суха гроза",
+    "Description": "Сухі грози небезпечні: блискавка може спричинити пожежу, а дощу, щоб її загасити, немає.",
     "BaseCost": 500,
     "KarmaType": "Bad",
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "RainyThunderstorm": {
     "DefName": "RainyThunderstorm",
     "Label": "гроза з дощем",
-    "Description": "Блискавка може розпочати пожежу, але дощ його погасить. Також дощ знижує швидкість руху та точність стрільби.",
+    "Description": "Блискавка спричиняє пожежі, але дощ їх гасить. Також дощ знижує швидкість руху й точність стрільби.",
     "BaseCost": 400,
     "KarmaType": "Bad",
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "FoggyRain": {
     "DefName": "FoggyRain",
@@ -69,7 +69,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "SnowHard": {
     "DefName": "SnowHard",
@@ -81,7 +81,7 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "SnowGentle": {
     "DefName": "SnowGentle",
@@ -93,19 +93,19 @@
     "Enabled": true,
     "ModSource": "Core",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "BloodRain": {
     "DefName": "BloodRain",
     "Label": "кривавий дощ",
-    "Description": "Будь-хто, хто піддається кривавому дощу досить довго, буде доведений до шаленої люті. Певні риси та психічна чутливість впливають на ефект.",
+    "Description": "Кожен, хто достатньо довго пробуде під кривавим дощем, впаде в шал берсерка. На цей ефект впливають певні риси й психічна чутливість.",
     "BaseCost": 3000,
     "KarmaType": "Doom",
     "EventCap": 3,
-    "Enabled": true,
+    "Enabled": false,
     "ModSource": "Anomaly",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "Windy": {
     "DefName": "Windy",
@@ -117,78 +117,78 @@
     "Enabled": true,
     "ModSource": "Odyssey",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "ToxRain": {
     "DefName": "ToxRain",
     "Label": "токсичний дощ",
-    "Description": "Токсичні дощі викликають отруєння токсинами в істотах, що попали під нього. Окрім того, вони зменшують точність далекобійної зброї, гасять вогонь та сповільнюють людей.",
+    "Description": "Токсичний дощ спричиняє в істот отруєння токсинами. Крім того, він знижує точність далекобійної зброї, гасить вогонь і сповільнює людей.",
     "BaseCost": 3200,
     "KarmaType": "Doom",
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Odyssey",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "Sandstorm": {
     "DefName": "Sandstorm",
     "Label": "піщана буря",
-    "Description": "Піщані бури зменшують точність далекобійної зброї, сповільнюють людей, а пісок забивається буквально усюди.",
+    "Description": "Піщані бурі знижують точність далекобійної зброї, сповільнюють людей і засипають усе піском.",
     "BaseCost": 1000,
     "KarmaType": "Bad",
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Odyssey",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "BlindFog": {
     "DefName": "BlindFog",
     "Label": "густий туман",
-    "Description": "Густий туман, що зменшує точність далекобійної зброї, а також її максимальну дальність.",
+    "Description": "Густий туман, що знижує точність і максимальну дальність далекобійної зброї.",
     "BaseCost": 400,
     "KarmaType": "Neutral",
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Odyssey",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "Overcast": {
     "DefName": "Overcast",
     "Label": "похмура погода",
-    "Description": "Небо закривають щільні хмари, зменшуючи рівень освітленості.",
+    "Description": "Густі хмари затуляють небо й знижують освітленість.",
     "BaseCost": 600,
     "KarmaType": "Neutral",
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Odyssey",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "Blizzard": {
     "DefName": "Blizzard",
     "Label": "завірюха",
-    "Description": "Завірюхи зменшують точність далекобійної зброї, гасять вогонь та сповільнюють людей.",
+    "Description": "Сніг знижує точність далекобійної зброї, гасить вогонь і сповільнює людей.",
     "BaseCost": 500,
     "KarmaType": "Bad",
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Odyssey",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   },
   "TorrentialRain": {
     "DefName": "TorrentialRain",
     "Label": "невщухаюча злива",
-    "Description": "Невщухаючі зливи викликають повені. Окрім того, вони зменшують точність далекобійної зброї, гасять вогонь та сповільнюють людей.",
+    "Description": "Злива спричиняє повені. Крім того, вона знижує точність далекобійної зброї, гасить вогонь і сповільнює людей.",
     "BaseCost": 1200,
     "KarmaType": "Bad",
     "EventCap": 3,
     "Enabled": true,
     "ModSource": "Odyssey",
     "modactive": true,
-    "Version": 1
+    "Version": 2
   }
 }
